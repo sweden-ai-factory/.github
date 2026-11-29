@@ -1,0 +1,16 @@
+{
+  "description": "Find out which open AI models your computer or server can run, how fast they run, and what they cost. One offline HTML file.",
+  "owner": "sweden-ai-factory",
+  "releases": [
+    {
+      "author": "benedikt-neyses",
+      "published_at": "2026-11-24T08:23:28Z",
+      "published_day": "2026-11-24",
+      "release": "Local LLM Picker 1.0",
+      "url": "https://github.com/sweden-ai-factory/local-llm-picker/releases/tag/v1.0.0"
+    }
+  ],
+  "repo": "local-llm-picker",
+  "total_releases": 1,
+  "url": "https://github.com/sweden-ai-factory/local-llm-picker"
+}

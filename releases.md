@@ -1,8 +1,10 @@
 # Released projects
 
-Listing <!-- releases_count starts -->6<!-- releases_count ends --> releases across <!-- project_count starts -->6<!-- project_count ends --> of our projects, ordered by the date of their most recent release.
+Listing <!-- releases_count starts -->7<!-- releases_count ends --> releases across <!-- project_count starts -->7<!-- project_count ends --> of our projects, ordered by the date of their most recent release.
 
 <!-- recent_releases starts -->
+* **[local-llm-picker](https://github.com/sweden-ai-factory/local-llm-picker)**: [Local LLM Picker 1.0](https://github.com/sweden-ai-factory/local-llm-picker/releases/tag/v1.0.0) - 2026-11-24
+<br />Find out which open AI models your computer or server can run, how fast they run, and what they cost. One offline HTML file.
 * **[xai-for-life-science](https://github.com/sweden-ai-factory/xai-for-life-science)**: [26.10](https://github.com/sweden-ai-factory/xai-for-life-science/releases/tag/26.10) - 2026-10-30
 <br />Explainable AI for Life Science
 * **[gen-ai-for-life-science](https://github.com/sweden-ai-factory/gen-ai-for-life-science)**: [26.10](https://github.com/sweden-ai-factory/gen-ai-for-life-science/releases/tag/26.10) - 2026-10-08
