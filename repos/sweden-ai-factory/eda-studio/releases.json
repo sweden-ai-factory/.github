@@ -1,0 +1,16 @@
+{
+  "description": "Explore and model tabular data without programming: statistics, PCA, clustering, PLS and pre-trained AI models. Runs locally, in your browser.",
+  "owner": "sweden-ai-factory",
+  "releases": [
+    {
+      "author": "benedikt-neyses",
+      "published_at": "2026-11-24T08:48:33Z",
+      "published_day": "2026-11-24",
+      "release": "EDA Studio 1.0",
+      "url": "https://github.com/sweden-ai-factory/eda-studio/releases/tag/v1.0.0"
+    }
+  ],
+  "repo": "eda-studio",
+  "total_releases": 1,
+  "url": "https://github.com/sweden-ai-factory/eda-studio"
+}

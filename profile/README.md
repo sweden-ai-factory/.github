@@ -23,6 +23,8 @@
 
 ### Recent releases
 <!-- recent_releases starts -->
+[eda-studio EDA Studio 1.0](https://github.com/sweden-ai-factory/eda-studio/releases/tag/v1.0.0) - 2026-11-24
+
 [local-llm-picker Local LLM Picker 1.0](https://github.com/sweden-ai-factory/local-llm-picker/releases/tag/v1.0.0) - 2026-11-24
 
 [xai-for-life-science 26.10](https://github.com/sweden-ai-factory/xai-for-life-science/releases/tag/26.10) - 2026-10-30
