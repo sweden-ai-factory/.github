@@ -46,6 +46,10 @@ More [recent releases](https://github.com/sweden-ai-factory/.github/blob/main/re
 
 ### News & blog
 <!-- blog starts -->
+[Exploring Responsible AI to Support Young People Facing Violence](https://swedenaifactory.se/news/2026/12/exploring-responsible-ai-to-support-young-people-facing-violence/) - 10 Dec 2026
+
+[From AI Act to Structured Testing of AI Systems](https://swedenaifactory.se/blog/2026/12/from-ai-act-to-structured-testing-of-ai-systems/) - 09 Dec 2026
+
 [Assessing High-Risk AI Systems under the EU AI Act: From Legal Requirements to Technical Verification](https://swedenaifactory.se/blog/2026/12/assessing-high-risk-ai-systems-under-the-eu-ai-act-from-legal-requirements-to-technical-verification/) - 03 Dec 2026
 
 [Using AI to ask neuroscience data questions in ordinary language](https://swedenaifactory.se/client-stories/2026/12/using-ai-to-ask-neuroscience-data-questions-in-ordinary-language/) - 03 Dec 2026
@@ -53,10 +57,6 @@ More [recent releases](https://github.com/sweden-ai-factory/.github/blob/main/re
 [Giving self-driving laboratories a platform to store, manage, and share their data](https://swedenaifactory.se/client-stories/2026/11/giving-self-driving-laboratories-a-platform-to-store-manage-and-share-their-data/) - 26 Nov 2026
 
 [Meet Boestad: Sweden AI Factory’s AI supercomputer](https://swedenaifactory.se/news/2026/11/meet-boestad-sweden-ai-factorys-ai-supercomputer/) - 25 Nov 2026
-
-[Security summary for EuroHPC supercomputers](https://swedenaifactory.se/blog/2026/11/security-summary-for-eurohpc-supercomputers/) - 24 Nov 2026
-
-[A Week at the AI for Metascience Hackathon](https://swedenaifactory.se/blog/2026/11/a-week-at-the-ai-for-metascience-hackathon/) - 19 Nov 2026
 <!-- blog ends -->
 [Read more](https://swedenaifactory.se/news-and-blog/)
 
